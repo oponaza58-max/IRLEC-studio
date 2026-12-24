@@ -1,0 +1,113 @@
+/* ==========================================================================
+   IRLEC STUDIO — Design Tokens
+   Dark Brutalism / Digital Architecture
+   ========================================================================== */
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/manrope-latin-ext.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/manrope-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../assets/fonts/space-grotesk-latin-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../assets/fonts/space-grotesk-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Core palette */
+  --void: #050608;
+  --graphite: #101216;
+  --graphite-soft: #0a0c10;
+  --steel: #252a32;
+  --silver: #c8cdd5;
+  --platinum: #f1f3f6;
+  --blue: #245bff;
+  --ice: #82a5ff;
+  --white: #ffffff;
+
+  --void-rgb: 5, 6, 8;
+  --graphite-rgb: 16, 18, 22;
+  --steel-rgb: 37, 42, 50;
+  --silver-rgb: 200, 205, 213;
+  --platinum-rgb: 241, 243, 246;
+  --blue-rgb: 36, 91, 255;
+  --ice-rgb: 130, 165, 255;
+
+  /* Typography */
+  --font-body: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Manrope", "Segoe UI", system-ui, sans-serif;
+
+  --fs-hero: clamp(3.9rem, 9.35vw, 9.2rem);
+  --fs-h2: clamp(2.9rem, 5.6vw, 5.3rem);
+  --fs-h3: clamp(1.85rem, 3vw, 2.8rem);
+  --fs-page-title: clamp(3.4rem, 8.4vw, 8.4rem);
+  --fs-body: clamp(1rem, 1.05vw, 1.125rem);
+  --fs-lead: clamp(1.125rem, 1.55vw, 1.5rem);
+  --fs-nav: 0.8125rem;
+  --fs-micro: 0.6875rem;
+
+  /* Layout */
+  --container-max: 1560px;
+  --gutter: clamp(1.25rem, 3.4vw, 3.25rem);
+  --section-pad: clamp(5.5rem, 10.5vw, 10.5rem);
+  --header-height: 74px;
+  --header-offset: 96px;
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --radius-lg: 32px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 220ms;
+  --dur-med: 480ms;
+  --dur-slow: 900ms;
+
+  /* Liquid glass */
+  --glass-blur: 24px;
+  --glass-sat: 165%;
+  --glass-fill: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.045) 42%, rgba(255, 255, 255, 0.075) 100%);
+  --glass-fill-strong: linear-gradient(140deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.055) 38%, rgba(130, 165, 255, 0.1) 100%);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.42), inset 0 -1px 0 rgba(255, 255, 255, 0.06), inset 1px 0 0 rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 24px 70px -24px rgba(0, 0, 0, 0.85), 0 2px 10px rgba(0, 0, 0, 0.3);
+
+  /* Misc */
+  --line: rgba(var(--silver-rgb), 0.16);
+  --line-soft: rgba(var(--silver-rgb), 0.09);
+  --line-strong: rgba(var(--silver-rgb), 0.3);
+  --text-muted: #8e96a3;
+  --text-dim: #646c78;
+  --blue-glow: 0 0 48px rgba(var(--blue-rgb), 0.45);
+}
